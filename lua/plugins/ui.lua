@@ -11,7 +11,14 @@ return {
       input = { enabled = true },
       lazygit = { enabled = true },
       notifier = { enabled = true },
-      picker = { enabled = true },
+      picker = {
+        enabled = true,
+        sources = {
+          explorer = {
+            hidden = true,
+          },
+        },
+      },
       quickfile = { enabled = true },
       words = { enabled = true },
     },
